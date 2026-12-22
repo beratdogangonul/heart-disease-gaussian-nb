@@ -1,0 +1,6 @@
+Yerel Python testi ve Colab kodunun dosya yükleme işlevi benzetilerek yapılan test aynı sonucu verdi. Spyder ve Colab arayüzleri doğrudan test edilmedi.
+
+{'priors': [0.5, 0.5], 'var_smoothing': 1e-09}
+{'Accuracy': 0.2095, 'Precision': 0.20040588533739218, 'Recall': 0.9875, 'F1 Score': 0.3331927456769296}
+
+Eğitim: 8000 kayıt | Test: 2000 kayıt
